@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>String Showcase: My Basic Info</title>
+    <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+    <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+    <style>
+        div{
+            background-color: burlywood;
+            font-size: 30px;
+            margin: 25px;
+            color: darkblue;
+        }
+        body{
+            background-color: antiquewhite;
+        }
+        input{
+            background-color: burlywood;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <input id="name" type="text" placeholder="Name"><br>
+    <input id="age" type="number" placeholder="Age"><br>
+    <input id="school" type="text" placeholder="School"><br>
+
+    <button py-click="generating_data()">Generate Message</button>
+
+    <div id="div1"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
